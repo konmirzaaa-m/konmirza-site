@@ -3,7 +3,7 @@ window.SITE = {
   logo: 'assets/logo.svg',
   glow: true,                                 // soft light behind the headline. Change to false to switch it off.
   email: 'editornadeemmirza@gmail.com',       // the public contact address
-  links: { Instagram: 'https://www.instagram.com/itskonmirza/', LinkedIn: 'https://www.linkedin.com/in/kon-mirza-497042458' },
+  links: { Instagram: 'https://www.instagram.com/kon.mirza/', LinkedIn: 'https://www.linkedin.com/in/kon-mirza-497042458' },
   ticker: ['design & motion', 'cinematography', 'photography'],
   music: 'assets/music.mp3',                  // background music. Replace this file with any song you have the rights to use.
   musicVolume: 0.25,                          // 0 is silent, 1 is full volume
